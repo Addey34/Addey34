@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "profile": "Atlas",
+  "files": [
+    {
+      "path": "assets/annexes/activity.svg",
+      "gitBlob": "054d09a9e19a0f348adbfb7c17b7a491dbb3ee00"
+    },
+    {
+      "path": "assets/atlas/action-activity.svg",
+      "gitBlob": "95c5a1baf889cef4ba985a832d354a35ebde33b8"
+    },
+    {
+      "path": "assets/atlas/action-capabilities.svg",
+      "gitBlob": "f93136a52a4d29ec53936dd8f6020ab533779751"
+    },
+    {
+      "path": "assets/atlas/action-case.svg",
+      "gitBlob": "4b857080ec850c8260feeacb75bf9b63b7e84baf"
+    },
+    {
+      "path": "assets/atlas/action-contact.svg",
+      "gitBlob": "5e09c5363220e9be137a997bd49102e48d96b138"
+    },
+    {
+      "path": "assets/atlas/action-demo.svg",
+      "gitBlob": "e2bfd99ce97a0255a296b3b7ce9ef9f0b8177875"
+    },
+    {
+      "path": "assets/atlas/action-home.svg",
+      "gitBlob": "e32e3cb4996ab20c3b314af2047bb92a7df25517"
+    },
+    {
+      "path": "assets/atlas/action-interface.svg",
+      "gitBlob": "33ce8914160412c469bf995d648ec4aa1c806d83"
+    },
+    {
+      "path": "assets/atlas/action-linkedin.svg",
+      "gitBlob": "3ca46dd22e8a3a00b0931bd4dee6e7f61284439b"
+    },
+    {
+      "path": "assets/atlas/action-live.svg",
+      "gitBlob": "0a66d426aec7d7651f9f474e16fed7b5a453f46b"
+    },
+    {
+      "path": "assets/atlas/action-method.svg",
+      "gitBlob": "7a71fe6866a7129f250b1eb039a876aa5f364ea1"
+    },
+    {
+      "path": "assets/atlas/action-portfolio.svg",
+      "gitBlob": "43c139db315c19724632dd51752706337da31daa"
+    },
+    {
+      "path": "assets/atlas/action-showcase.svg",
+      "gitBlob": "ffac5ecf79a023a53cb4019889fb61855bcd019e"
+    },
+    {
+      "path": "assets/atlas/action-source.svg",
+      "gitBlob": "a80cbea0e645787e1e7c8969fbcb23fc08cda898"
+    },
+    {
+      "path": "assets/atlas/action-work.svg",
+      "gitBlob": "cf242a294921fb1b37c01eab0e5438b5924d64d2"
+    },
+    {
+      "path": "assets/atlas/chapter-rule-dark.svg",
+      "gitBlob": "bf07255a169675c0df8314419fc1e7dd95deb76c"
+    },
+    {
+      "path": "assets/atlas/chapter-rule-light.svg",
+      "gitBlob": "a8e90bca7f171b960c91c768755beeaa3171021b"
+    },
+    {
+      "path": "assets/atlas/domain-compute.svg",
+      "gitBlob": "c37f2cb7e2b7018d31a7c223a8eea2fb93c0fce1"
+    },
+    {
+      "path": "assets/atlas/domain-quality.svg",
+      "gitBlob": "042018bb77bc9667378aed362f0462d1f68ef0f9"
+    },
+    {
+      "path": "assets/atlas/domain-spatial.svg",
+      "gitBlob": "b1668ebbef686aaa54a5068b87c244f845fb19eb"
+    },
+    {
+      "path": "assets/atlas/domain-web.svg",
+      "gitBlob": "22b7c497212c8613709ddbb412f06207da028061"
+    },
+    {
+      "path": "assets/atlas/hero-desktop-dark.svg",
+      "gitBlob": "2e6e37b098dea4a4c4d3da5b9e15cb269f80040a"
+    },
+    {
+      "path": "assets/atlas/hero-desktop-light.svg",
+      "gitBlob": "fd52fca7eef14dc6225a3a177faf803433199e14"
+    },
+    {
+      "path": "assets/atlas/hero-mobile-dark.svg",
+      "gitBlob": "25c3d93413f3f6bbefcc2582f9e305cb4d6aba60"
+    },
+    {
+      "path": "assets/atlas/hero-mobile-light.svg",
+      "gitBlob": "d12e86a66deb461dcc554d23366cd2cf5b6c093d"
+    },
+    {
+      "path": "assets/atlas/signature-dark.svg",
+      "gitBlob": "72286d421f6d801379b29ba824851294d84b618a"
+    },
+    {
+      "path": "assets/atlas/signature-light.svg",
+      "gitBlob": "2a4f3b60ec9308d28a5eadc950582019bf06e2be"
+    },
+    {
+      "path": "experiences/engineering-method.md",
+      "gitBlob": "b77767b4fa9252f75941816c1ff7c6fc58d71a2a"
+    },
+    {
+      "path": "experiences/evidence-map.md",
+      "gitBlob": "a8c4bb7d5b2fcb5a6d7fc45232c505aed4c8b29b"
+    },
+    {
+      "path": "experiences/public-evidence.md",
+      "gitBlob": "126e2ab42a6294890c8edd3f10254cb743dbe599"
+    },
+    {
+      "path": "experiences/technical-index.md",
+      "gitBlob": "5903517f7500e3d46759f276122a80899b0fba23"
+    },
+    {
+      "path": "README.md",
+      "gitBlob": "bbdc9fdf10e399e3542b0e8166929f69dc5fc9e4"
+    }
+  ]
+}
