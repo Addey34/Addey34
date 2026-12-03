@@ -10,7 +10,7 @@ from urllib.parse import unquote
 import xml.etree.ElementTree as ET
 
 PAGES = ("README.md", "experiences/technical-index.md", "experiences/evidence-map.md",
-         "experiences/engineering-method.md", "experiences/public-evidence.md")
+         "experiences/engineering-method.md")
 NS = "{http://www.w3.org/2000/svg}"
 LINK = re.compile(r'(?:href|src|srcset)="([^"]+)"|\]\(([^)]+)\)')
 OBSOLETE = re.compile(r"observatory-stl|action-geometry|action-model|\.stl\b", re.I)
@@ -36,7 +36,7 @@ def verify(root, manifest):
     records = manifest["files"]
     require(manifest["schemaVersion"] == 1 and manifest["profile"] == "Atlas", "Wrong manifest")
     paths = {r["path"] for r in records}
-    require(len(paths) == len(records) == 32, "Unexpected payload or duplicates")
+    require(len(paths) == len(records) == 29, "Unexpected payload or duplicates")
     require(set(PAGES) == {p for p in paths if p.endswith(".md")}, "Unexpected Markdown pages")
     require(not any(OBSOLETE.search(p) for p in paths), "Obsolete geometry payload")
     texts = {}
@@ -78,6 +78,8 @@ def verify(root, manifest):
                     f"Unexpected CSS dependency or animation {name}")
         else:
             require(False, f"Unexpected payload type {name}")
+    require(svg_count == 25, "Unexpected SVG count")
+    referenced_assets = set()
     internal = fragments = external = 0
     for name, text in texts.items():
         require(not OBSOLETE.search(text), f"Obsolete geometry link in {name}")
@@ -93,6 +95,8 @@ def verify(root, manifest):
             rel, sep, frag = value.partition("#")
             dest = posixpath.normpath(posixpath.join(posixpath.dirname(name), unquote(rel))) if rel else name
             require(dest in paths, f"Broken relative link: {name} -> {value}")
+            if dest.endswith(".svg"):
+                referenced_assets.add(dest)
             internal += 1
             if sep:
                 require(dest in texts and unquote(frag) in anchors(texts[dest]), f"Broken anchor: {name} -> {value}")
@@ -104,14 +108,11 @@ def verify(root, manifest):
     require(len(re.findall(r"^### ", texts[PAGES[2]], re.M)) == 6, "Case count changed")
     steps = re.findall(r"<strong>([1-9])\. ", texts[PAGES[3]])
     require(steps == list("123456789"), "Method steps changed")
-    rows = re.findall(r"^\| (2026-\d\d-\d\d) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \|", texts[PAGES[4]], re.M)
-    require(len(rows) == 28 and len({row[0] for row in rows}) == 28, "Activity row count changed")
-    totals = [sum(int(row[i]) for row in rows) for i in range(1, 5)]
-    require(totals == [114, 0, 67, 52] and sum(totals) == 233, "Activity totals changed")
-    require(internal == 216 and fragments == 91 and external == 47, "Reference counts changed")
+    require(referenced_assets == {p for p in paths if p.endswith(".svg")}, "Unused SVG asset")
+    require(internal == 192 and fragments == 91 and external == 43, "Reference counts changed")
     print(json.dumps({"files": len(paths), "svg": svg_count, "payloadBytes": byte_count,
                       "internalReferences": internal, "fragmentReferences": fragments,
-                      "externalOccurrences": external, "activityTotals": totals,
+                      "externalOccurrences": external,
                       "scope": "source and integrity only; no browser or live endpoint check"}, indent=2))
 
 if __name__ == "__main__":

@@ -3,14 +3,6 @@
   "profile": "Atlas",
   "files": [
     {
-      "path": "assets/annexes/activity.svg",
-      "gitBlob": "054d09a9e19a0f348adbfb7c17b7a491dbb3ee00"
-    },
-    {
-      "path": "assets/atlas/action-activity.svg",
-      "gitBlob": "95c5a1baf889cef4ba985a832d354a35ebde33b8"
-    },
-    {
       "path": "assets/atlas/action-capabilities.svg",
       "gitBlob": "f93136a52a4d29ec53936dd8f6020ab533779751"
     },
@@ -112,23 +104,19 @@
     },
     {
       "path": "experiences/engineering-method.md",
-      "gitBlob": "b77767b4fa9252f75941816c1ff7c6fc58d71a2a"
+      "gitBlob": "b00bd7ec730e3508a42d9295eac7cdc4adc75047"
     },
     {
       "path": "experiences/evidence-map.md",
-      "gitBlob": "a8c4bb7d5b2fcb5a6d7fc45232c505aed4c8b29b"
-    },
-    {
-      "path": "experiences/public-evidence.md",
-      "gitBlob": "126e2ab42a6294890c8edd3f10254cb743dbe599"
+      "gitBlob": "e600a6b2245b917ab085fc64f6c1dce8b74c2990"
     },
     {
       "path": "experiences/technical-index.md",
-      "gitBlob": "5903517f7500e3d46759f276122a80899b0fba23"
+      "gitBlob": "7cfd51807e7372ab8f3b7f807661eb7d9cf05bc9"
     },
     {
       "path": "README.md",
-      "gitBlob": "bbdc9fdf10e399e3542b0e8166929f69dc5fc9e4"
+      "gitBlob": "b4f532ca179001cf3871803182e3428238558ed2"
     }
   ]
 }
