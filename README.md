@@ -61,12 +61,6 @@ I define the product direction and architecture, organize specialized AI agents 
 
 <a href="./experiences/engineering-method.md"><img src="./assets/atlas/action-method.svg" width="86" height="32" alt="Explore engineering method" /></a>
 
-## Further exploration
-
-Explore the technical landscape, the decisions behind my work and a dated view of selected public development.
-
-<a href="./experiences/public-evidence.md"><img src="./assets/atlas/action-activity.svg" width="86" height="32" alt="Dated public activity" /></a>
-
 ---
 
 <picture>

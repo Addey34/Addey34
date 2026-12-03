@@ -1,6 +1,6 @@
 # Engineering method
 
-<a href="../README.md"><img src="../assets/atlas/action-home.svg" width="82" height="32" alt="Profile" /></a> <a href="./technical-index.md"><img src="../assets/atlas/action-capabilities.svg" width="112" height="32" alt="Capabilities" /></a> <a href="./evidence-map.md"><img src="../assets/atlas/action-work.svg" width="112" height="32" alt="Case studies" /></a> <a href="./public-evidence.md"><img src="../assets/atlas/action-activity.svg" width="86" height="32" alt="Activity" /></a>
+<a href="../README.md"><img src="../assets/atlas/action-home.svg" width="82" height="32" alt="Profile" /></a> <a href="./technical-index.md"><img src="../assets/atlas/action-capabilities.svg" width="112" height="32" alt="Capabilities" /></a> <a href="./evidence-map.md"><img src="../assets/atlas/action-work.svg" width="112" height="32" alt="Case studies" /></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/atlas/chapter-rule-dark.svg" />

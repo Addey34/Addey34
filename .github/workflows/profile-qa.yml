@@ -4,7 +4,6 @@ on:
     paths:
       - README.md
       - assets/atlas/**
-      - assets/annexes/**
       - experiences/**
       - scripts/check-atlas.py
       - atlas-release-manifest.json
@@ -15,7 +14,6 @@ on:
     paths:
       - README.md
       - assets/atlas/**
-      - assets/annexes/**
       - experiences/**
       - scripts/check-atlas.py
       - atlas-release-manifest.json
