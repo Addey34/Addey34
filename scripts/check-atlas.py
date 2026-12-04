@@ -109,7 +109,7 @@ def verify(root, manifest):
     steps = re.findall(r"<strong>([1-9])\. ", texts[PAGES[3]])
     require(steps == list("123456789"), "Method steps changed")
     require(referenced_assets == {p for p in paths if p.endswith(".svg")}, "Unused SVG asset")
-    require(internal == 192 and fragments == 91 and external == 43, "Reference counts changed")
+    require(internal == 192 and fragments == 91 and external == 50, "Reference counts changed")
     print(json.dumps({"files": len(paths), "svg": svg_count, "payloadBytes": byte_count,
                       "internalReferences": internal, "fragmentReferences": fragments,
                       "externalOccurrences": external,

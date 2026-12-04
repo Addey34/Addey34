@@ -4,6 +4,8 @@
 
 I'm a self-taught developer and independent product builder, working primarily with native JavaScript/TypeScript, with Python for compute, data and AI. I connect web engineering, real-time 3D, scientific and geospatial visualization, games, local AI and automation — from the first product idea to architecture, validation and delivery.
 
+Open to remote projects and roles in web development, business applications, workflow automation and interactive 3D.
+
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/atlas/hero-mobile-dark.svg" />
   <source media="(max-width: 640px)" srcset="./assets/atlas/hero-mobile-light.svg" />
@@ -11,7 +13,7 @@ I'm a self-taught developer and independent product builder, working primarily w
   <img src="./assets/atlas/hero-desktop-light.svg" alt="Design through systems — AG architectural monogram" width="100%" />
 </picture>
 
-<a href="https://adrianguichard.dev"><img src="./assets/atlas/action-portfolio.svg" width="102" height="32" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/adrianguichard/"><img src="./assets/atlas/action-linkedin.svg" width="98" height="32" alt="LinkedIn" /></a> <a href="mailto:contact@adrianguichard.dev"><img src="./assets/atlas/action-contact.svg" width="96" height="32" alt="Contact" /></a>
+<a href="https://www.adrianguichard.dev/"><img src="./assets/atlas/action-portfolio.svg" width="102" height="32" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/adrianguichard/"><img src="./assets/atlas/action-linkedin.svg" width="98" height="32" alt="LinkedIn" /></a> <a href="mailto:contact@adrianguichard.dev"><img src="./assets/atlas/action-contact.svg" width="96" height="32" alt="Contact" /></a>
 
 <a href="./experiences/technical-index.md"><img src="./assets/atlas/action-capabilities.svg" width="112" height="32" alt="Capabilities" /></a> <a href="./experiences/evidence-map.md"><img src="./assets/atlas/action-work.svg" width="112" height="32" alt="Case studies" /></a> <a href="./experiences/engineering-method.md"><img src="./assets/atlas/action-method.svg" width="86" height="32" alt="Method" /></a>
 
@@ -45,7 +47,7 @@ Six selected case studies, spanning products, an earlier pilot and creative engi
   <tr><td><strong>MagNotes</strong> · <em>Visual productivity</em><br />One note model across canvas, Kanban, calendar and timeline.<br /><a href="./experiences/evidence-map.md#magnotes"><img src="./assets/atlas/action-case.svg" width="98" height="32" alt="MagNotes — case study" /></a> <a href="https://magnotes.adrianguichard.dev"><img src="./assets/atlas/action-live.svg" width="70" height="32" alt="MagNotes — live experience" /></a> <a href="https://github.com/Addey34/magnotes-frontend"><img src="./assets/atlas/action-source.svg" width="84" height="32" alt="MagNotes — public source" /></a></td></tr>
   <tr><td><strong>AIGen</strong> · <em>Local AI product in development</em><br />Browser-to-local orchestration, hardware-specific runtimes and documented CPU inference.<br /><a href="./experiences/evidence-map.md#aigen"><img src="./assets/atlas/action-case.svg" width="98" height="32" alt="AIGen — case study" /></a> <a href="https://app.adrianguichard.dev/"><img src="./assets/atlas/action-interface.svg" width="104" height="32" alt="AIGen — public interface" /></a></td></tr>
   <tr><td><strong>SiteGuardian</strong> · <em>Earlier controlled pilot</em><br />Incident detection, verified recovery and regression; fictional public demo.<br /><a href="./experiences/evidence-map.md#siteguardian"><img src="./assets/atlas/action-case.svg" width="98" height="32" alt="SiteGuardian — case study" /></a> <a href="https://siteguardian.adrianguichard.dev/"><img src="./assets/atlas/action-demo.svg" width="78" height="32" alt="SiteGuardian — fictional demo" /></a></td></tr>
-  <tr><td><strong>Portfolio 2.0</strong> · <em>Creative engineering</em><br />Interactive 3D and educational exhibits explaining technical systems.<br /><a href="./experiences/evidence-map.md#portfolio"><img src="./assets/atlas/action-case.svg" width="98" height="32" alt="Portfolio 2.0 — case study" /></a> <a href="https://adrianguichard.dev"><img src="./assets/atlas/action-live.svg" width="70" height="32" alt="Portfolio 2.0 — live experience" /></a> <a href="https://github.com/Addey34/my-portfolio-ag-2.0"><img src="./assets/atlas/action-source.svg" width="84" height="32" alt="Portfolio 2.0 — public source" /></a></td></tr>
+  <tr><td><strong>Portfolio 2.0</strong> · <em>Creative engineering</em><br />Art-directed 3D, reproducible asset pipelines and interactive technical exhibits.<br /><a href="./experiences/evidence-map.md#portfolio"><img src="./assets/atlas/action-case.svg" width="98" height="32" alt="Portfolio 2.0 — case study" /></a> <a href="https://www.adrianguichard.dev/"><img src="./assets/atlas/action-live.svg" width="70" height="32" alt="Portfolio 2.0 — live experience" /></a> <a href="https://github.com/Addey34/my-portfolio-ag-2.0"><img src="./assets/atlas/action-source.svg" width="84" height="32" alt="Portfolio 2.0 — public source" /></a></td></tr>
 </table>
 
 [Explore additional work, prototypes and earlier experience](./experiences/evidence-map.md#additional-work-and-explorations)
