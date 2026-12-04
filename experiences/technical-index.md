@@ -84,7 +84,7 @@ Design resumable transfers and uploads, HTTP Range handling, disk and object sto
 
 ### Interactive rendering
 
-Create interactive browser scenes, shader-driven materials and procedural geometry. Address level of detail, mesh compression, asset preparation, progressive texture loading, GPU memory and rendering budgets.
+Create interactive browser scenes, shader-driven materials and procedural geometry. Address level of detail, mesh compression, scripted Blender asset construction, content-addressed model delivery, progressive texture loading, GPU memory and rendering budgets.
 
 **Tools**
 `Three.js` `WebGL` `GLSL` `Blender/Python` `glTF/GLB` `meshoptimizer` `xatlas`
@@ -100,7 +100,7 @@ Explore browser-based immersive interaction and spatial presentation through Web
 
 ### Scientific data integration
 
-Integrate astronomical calculations, orbital propagation, scientific datasets and geospatial information into interactive visualizations. Keep data provenance and rendering scale distinct. Work with celestial mechanics, reference frames, star coordinates, geodesy, planetary tiles, relief, imagery, 3D buildings and weather datasets; coverage and source rights vary.
+Integrate astronomical calculations, orbital propagation, scientific datasets and geospatial information into interactive visualizations. Distinguish source provenance, sampling resolution, effective observation detail and rendering scale. Work with celestial mechanics, reference frames, star coordinates, geodesy, planetary tiles, relief, imagery, 3D buildings and weather datasets; coverage and source rights vary.
 
 **Tools**
 `Astronomy Engine` `satellite.js / SGP4` `JPL Horizons` `SPICE / spiceypy` `NASA/PDS` `IAU` `USGS` `CelesTrak` `NumPy` `SciPy` `Pillow` `mathjs`
@@ -317,7 +317,7 @@ The objective is to translate those experiments into reliable, useful systems th
 
 ### Galaxy 3D
 
-[Live](https://galaxy.adrianguichard.dev) · [Pinned evidence](https://github.com/Addey34/galaxy-3d/blob/0cf95996bce17ada5025bf68056944a1ae502b61/package.json)
+[Live](https://galaxy.adrianguichard.dev) · [Pinned evidence](https://github.com/Addey34/galaxy-3d/blob/a60f524edb8f37f83726cc08e109f6809c348ad9/package.json)
 
 - **Runtime declarations:** Astronomy Engine · satellite.js · Three.js.
 - **Development declarations:** axe-core · Playwright · ESLint · meshoptimizer · Prettier · TypeScript · Vite · Vitest · xatlas · Zod.
@@ -337,7 +337,7 @@ The objective is to translate those experiments into reliable, useful systems th
 
 ### Portfolio 2.0
 
-[Live](https://adrianguichard.dev) · [Pinned evidence](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/package.json)
+[Live](https://www.adrianguichard.dev/) · [Pinned evidence](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/package.json)
 
 - **Runtime declarations:** GSAP · Lenis · Three.js.
 - **Development declarations:** Playwright · ESLint · Prettier · TypeScript · Vite · Vitest.

@@ -32,7 +32,7 @@ Six perspectives on my AI-assisted engineering practice. Each case presents the 
 
 > **Documented result**
 >
-> Explore the solar system progressively from broad views toward planetary surfaces. Astronomical sources and comparisons with JPL Horizons are documented.
+> Explore the solar system progressively from broad views toward planetary surfaces. Astronomical sources and comparisons with JPL Horizons are documented. The 4 December 2026 release extends Ganymede imagery to a 16,384-pixel sampling grid, with explicit provenance and effective-resolution limits.
 
 **Problem.** Make astronomical distances and scientific data navigable without losing visual clarity.
 
@@ -45,11 +45,13 @@ Six perspectives on my AI-assisted engineering practice. Each case presents the 
 <details>
 <summary><strong>Technical evidence and related capabilities</strong></summary>
 
-**Public educational exhibit.** A bounded power-law mapping compares compressed and proportional astronomical distances using three reference bodies. It is a scale illustration, not an orbital simulation. [Scale model](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/src/visual/galaxyScaleModel.ts)
+**Scientific imagery pipeline.** Ganymede's USGS mosaic is delivered through NASA Trek tiles. The registry distinguishes candidate acquisition-date envelopes from exact mosaic dates and sampling resolution from observed detail. The increased sampling does not create new observations. [Tileset registry](https://github.com/Addey34/galaxy-3d/blob/a60f524edb8f37f83726cc08e109f6809c348ad9/src/registry/products/tilesets/ganymede-voyager-galileossi-global-1km.json) · [Provenance logic](https://github.com/Addey34/galaxy-3d/blob/a60f524edb8f37f83726cc08e109f6809c348ad9/src/core/imageryProvenance.ts) · [Release evidence](https://github.com/Addey34/galaxy-3d/pull/612)
+
+**Public educational exhibit.** A bounded power-law mapping compares compressed and proportional astronomical distances using three reference bodies. It is a scale illustration, not an orbital simulation. [Scale model](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/src/visual/galaxyScaleModel.ts)
 
 **Related capabilities:** [Interactive rendering](./technical-index.md#interactive-rendering) · [Immersive experiences](./technical-index.md#immersive-experiences) · [Scientific data integration](./technical-index.md#scientific-data-integration) · [Browser quality and accessibility](./technical-index.md#browser-quality-and-accessibility).
 
-[Technical manifest](https://github.com/Addey34/galaxy-3d/blob/0cf95996bce17ada5025bf68056944a1ae502b61/package.json)
+[Technical manifest](https://github.com/Addey34/galaxy-3d/blob/a60f524edb8f37f83726cc08e109f6809c348ad9/package.json)
 
 </details>
 
@@ -78,7 +80,7 @@ Six perspectives on my AI-assisted engineering practice. Each case presents the 
 <details>
 <summary><strong>Technical evidence and related capabilities</strong></summary>
 
-**Public educational exhibit.** A local two-client simulation demonstrates authoritative state, version checks, rejected commands and convergence under simulated latency, with an injectable clock. It does not connect to live game servers. [Synchronization model](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/src/visual/ludoraSyncModel.ts)
+**Public educational exhibit.** A local two-client simulation demonstrates authoritative state, version checks, rejected commands and convergence under simulated latency, with an injectable clock. It does not connect to live game servers. [Synchronization model](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/src/visual/ludoraSyncModel.ts)
 
 **Related capabilities:** [Game interaction](./technical-index.md#game-interaction) · [Connected game systems](./technical-index.md#connected-game-systems) · [Typed application development](./technical-index.md#typed-application-development).
 
@@ -111,7 +113,7 @@ Six perspectives on my AI-assisted engineering practice. Each case presents the 
 <details>
 <summary><strong>Technical evidence and related capabilities</strong></summary>
 
-**Public educational exhibit.** One fictional note model feeds graph, Kanban and timeline projections. Editing the shared state changes the projections without maintaining separate view stores. [Knowledge model](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/src/visual/magnotesKnowledgeModel.ts)
+**Public educational exhibit.** One fictional note model feeds graph, Kanban and timeline projections. Editing the shared state changes the projections without maintaining separate view stores. [Knowledge model](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/src/visual/magnotesKnowledgeModel.ts)
 
 **Related capabilities:** [Typed application development](./technical-index.md#typed-application-development) · [Responsive interfaces](./technical-index.md#responsive-interfaces) · [Browser quality and accessibility](./technical-index.md#browser-quality-and-accessibility) · [Persistence and data modelling](./technical-index.md#persistence-and-data-modelling).
 
@@ -148,7 +150,7 @@ Six perspectives on my AI-assisted engineering practice. Each case presents the 
 
 **Related capabilities:** [API and service integration](./technical-index.md#api-and-service-integration) · [Model integration](./technical-index.md#model-integration) · [Local runtime exploration](./technical-index.md#local-runtime-exploration).
 
-[Educational model source](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/src/visual/aigenExecutionModel.ts)
+[Educational model source](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/src/visual/aigenExecutionModel.ts)
 
 </details>
 
@@ -181,7 +183,7 @@ Six perspectives on my AI-assisted engineering practice. Each case presents the 
 
 **Related capabilities:** [API and service integration](./technical-index.md#api-and-service-integration) · [Persistence and data modelling](./technical-index.md#persistence-and-data-modelling) · [Browser automation](./technical-index.md#browser-automation) · [Continuous verification](./technical-index.md#continuous-verification).
 
-[Educational model source](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/src/visual/siteguardianResilienceModel.ts)
+[Educational model source](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/src/visual/siteguardianResilienceModel.ts)
 
 </details>
 
@@ -193,28 +195,30 @@ Six perspectives on my AI-assisted engineering practice. Each case presents the 
 
 **Interactive engineering portfolio**
 
-<a href="https://adrianguichard.dev"><img src="../assets/atlas/action-live.svg" width="70" height="32" alt="Portfolio — Live portfolio" /></a> <a href="https://github.com/Addey34/my-portfolio-ag-2.0"><img src="../assets/atlas/action-source.svg" width="84" height="32" alt="Portfolio — Source" /></a>
+<a href="https://www.adrianguichard.dev/"><img src="../assets/atlas/action-live.svg" width="70" height="32" alt="Portfolio — Live portfolio" /></a> <a href="https://github.com/Addey34/my-portfolio-ag-2.0"><img src="../assets/atlas/action-source.svg" width="84" height="32" alt="Portfolio — Source" /></a>
 
 > **Documented result**
 >
-> The public repository contains the project catalogue and distinct execution and resilience models used for the technical exhibits.
+> The 4 December 2026 release combines a curated interactive 3D experience, a versioned Blender asset pipeline and educational exhibits. Release qualification records reproducible model exports, verified build artifacts and browser checks.
 
 **Problem.** Present technical work through interactive experiences rather than a static list of projects.
 
-**Engineering approach.** Combine a structured project catalogue with creative 3D presentation and educational models. Separate illustrative simulations from product execution.
+**Engineering approach.** Combine a structured project catalogue with art direction, scripted 3D asset production and interactive technical models. Keep content accessible independently of WebGL and separate illustrative simulations from product execution.
 
 **System flow**
 
-`Project catalogue` → `Creative presentation` → `Educational models`
+`Project catalogue` + `Blender assets` → `Interactive presentation` → `Browser verification`
 
 <details>
 <summary><strong>Technical evidence and related capabilities</strong></summary>
 
-**Rendering implementation.** A texture preparation cache tracks both texture and source versions; the reflection loader reads a prefiltered atlas when available and permits procedural fallback. [Texture cache](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/src/visual/TextureWarmupCache.ts) · [Reflection loader](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/src/visual/studioReflection.ts)
+**Rendering implementation.** A texture preparation cache tracks both texture and source versions; the reflection loader reads a prefiltered atlas when available and permits procedural fallback. [Texture cache](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/src/visual/TextureWarmupCache.ts) · [Reflection loader](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/src/visual/studioReflection.ts)
+
+**Asset and interaction pipeline.** Scripted Blender construction produces articulated scene objects; the Vite build emits compressed GLB assets under content-derived paths. Browser scenarios cover interactive exhibits and correspondence, including reduced-motion and no-WebGL fallback paths. Mobile qualification is emulation-based, with portrait transitions and short landscape layouts remaining review areas. [Blender construction](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/tools/build_contact_letter.py) · [Model transport](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/tools/modelAssets.ts) · [Browser scenarios](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/e2e/frontend-mastery.spec.ts) · [Release evidence](https://github.com/Addey34/my-portfolio-ag-2.0/pull/79)
 
 **Related capabilities:** [Typed application development](./technical-index.md#typed-application-development) · [Creative interaction](./technical-index.md#creative-interaction) · [Interactive rendering](./technical-index.md#interactive-rendering) · [Browser quality and accessibility](./technical-index.md#browser-quality-and-accessibility).
 
-[Technical manifest](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/package.json)
+[Technical manifest](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/package.json)
 
 </details>
 
@@ -262,7 +266,7 @@ Earlier work spans web sites, server-side web features, archived commerce experi
 
 ## Source notes
 
-The project descriptions and dated results are adapted from the [public portfolio catalogue](https://github.com/Addey34/my-portfolio-ag-2.0/blob/0dcc0ae3ab6b17833e0c6c0543395793cb77b00e/src/content/projects.ts). Educational exhibit sources are separate from product implementations.
+Project descriptions and historical results are based on the [public portfolio catalogue](https://github.com/Addey34/my-portfolio-ag-2.0/blob/d85a151c13e6d5d64c7978ce051d0867877d611a/src/content/projects.ts). Newer release-specific evidence is linked within the relevant cases. Educational exhibit sources are separate from product implementations.
 
 ---
 
